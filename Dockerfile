@@ -3,6 +3,8 @@ FROM nginx:alpine
 COPY nginx.conf /etc/nginx/conf.d/default.conf
 COPY index.html /usr/share/nginx/html/index.html
 COPY docs/ /usr/share/nginx/html/docs/
+# Files keep the mode they had on the computer that builds the image; nginx needs to read them.
+RUN chmod -R a+rX /usr/share/nginx/html
 
 EXPOSE 8080
 
