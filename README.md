@@ -1,5 +1,7 @@
 # herald-tools
 
+> **Moved.** These pages now live at [centaur.tools/bianor/](https://centaur.tools/bianor/). `nginx.conf` sends every herald.tools address there. The pages below are kept so the site can be restored.
+
 Marketing landing page and docs for [Herald](https://github.com/jmcentire/herald) — the lightweight webhook relay and message queue for AI agents and local services that can't expose a public endpoint.
 
 Static HTML, served by nginx from a small Fly.io app. Two pages:
